@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="StockMaster.API/StockMaster.API.csproj" />
+    <Project Path="StockMaster.Application/StockMaster.Application.csproj" />
+    <Project Path="StockMaster.Domain/StockMaster.Domain.csproj" />
+    <Project Path="StockMaster.Infrastructure/StockMaster.Infrastructure.csproj" />
+  </Folder>
+</Solution>
