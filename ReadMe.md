@@ -1,6 +1,6 @@
 # StockMaster - Corporate Asset Management System
 
-StockMaster is a backend API designed to manage company assets (laptops, phones, peripherals) and track their assignment to employees. Built with .NET 8, it adheres to Clean Architecture principles and implements the CQRS pattern for scalability and maintainability.
+StockMaster is a backend API designed to manage company assets (laptops, phones, peripherals) and track their assignment to employees. Built with .NET 10, it adheres to Clean Architecture principles and implements the CQRS pattern for scalability and maintainability.
 
 ## 🚀 Key Features
 
@@ -36,7 +36,7 @@ The solution is structured using Onion Architecture to ensure separation of conc
  StockMaster.API RESTful endpoints and middleware configuration.
 # StockMaster - Corporate Asset Management System
 
-StockMaster is a backend API designed to manage company assets (laptops, phones, peripherals) and track their assignment to employees. Built with .NET 8, it adheres to Clean Architecture principles and implements the CQRS pattern for scalability and maintainability.
+StockMaster is a backend API designed to manage company assets (laptops, phones, peripherals) and track their assignment to employees. Built with .NET 10, it adheres to Clean Architecture principles and implements the CQRS pattern for scalability and maintainability.
 
 ## 🚀 Key Features
 
